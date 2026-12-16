@@ -13,3 +13,7 @@ Este sitio recoge la documentación técnica, guías de comandos y resúmenes pr
 
 > [!TIP]
 > Utiliza el menú lateral izquierdo para navegar por los apuntes técnicos de cada bloque de la UT7.
+
+## Actividad A22
+
+<a href="A22%20Instalaciones.pdf" target="_blank" rel="noopener">Abrir PDF: A22 - Instalaciones</a>
