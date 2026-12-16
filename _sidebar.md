@@ -8,5 +8,6 @@
   * [Topologías de red](ut1/redes.md)
 * **UT2 - Sistemas operativos**
   * [A22 - Actividad de instalaciones](UT2/Actividad%20Instalaciones.md)
+  * [A251 - HASH](UT2/act251-hash.md)
 * **Actividades**
   * <a href="A22%20Instalaciones.pdf" target="_blank" rel="noopener">A22 - Instalaciones</a>
